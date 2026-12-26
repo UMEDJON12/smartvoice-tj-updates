@@ -1,8 +1,10 @@
 {
-  "state": "intent",
+  "state": "accepted",
   "versionName": "5.2.122-TJ",
   "versionCode": 4261,
   "validateOnly": false,
-  "runId": "51997469485",
-  "startedAt": 1798313487
+  "acceptedByFcm": true,
+  "deviceDeliveryConfirmed": false,
+  "messageName": "projects/smartvoice-updates/messages/112301386429551537",
+  "runId": "51997469485"
 }
